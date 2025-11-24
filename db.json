@@ -1,0 +1,85 @@
+{
+  "users": [
+{
+      "id": "u1",
+      "name": "Admin Droguería",
+      "email": "admin@drogueria.local",
+      "passwordHash": "$2b$12$iIHN.V2ZigkVZHFDCIMmPuTv5iE3nhBuKwM8O5QAfE39DJWsGU.Cq",
+      "phone": "3000000000"
+    },
+    {
+      "id": "u1764005698949",
+      "name": "juan",
+      "email": "juan@gmail.com",
+      "passwordHash": "$2a$10$aPlLtnc7KFP43bpnt9UVmeCcXBREMYXUXlDiRuKk5xi3UejGfwuYC",
+      "phone": "3000000001"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "title": "Paracetamol 500mg",
+      "description": "Analgesico y antipiretico. Caja con 20 tabletas.",
+      "price": 12.5,
+      "category": "Medicamentos",
+      "image": "https://via.placeholder.com/600x400?text=Paracetamol+500mg",
+      "prescription": false
+    },
+    {
+      "id": "p2",
+      "title": "Vitamina C 1000mg",
+      "description": "Suplemento vitamínico. Frasco con 60 tabletas.",
+      "price": 24.9,
+      "category": "Vitaminas y Suplementos",
+      "image": "https://via.placeholder.com/600x400?text=Vitamina+C+1000mg",
+      "prescription": false
+    },
+    {
+      "id": "p3",
+      "title": "Crema Hidratante Facial",
+      "description": "Crema hidratante para todo tipo de piel. 50ml.",
+      "price": 35.8,
+      "category": "Cuidado Personal",
+      "image": "https://via.placeholder.com/600x400?text=Crema+Facial",
+      "prescription": false
+    },
+    {
+      "id": "p4",
+      "title": "Termómetro Digital",
+      "description": "Termómetro digital de precisión con pantalla LCD.",
+      "price": 45,
+      "category": "Primeros Auxilios",
+      "image": "https://via.placeholder.com/600x400?text=Termometro+Digital",
+      "prescription": false
+    },
+    {
+      "id": "p5",
+      "title": "Pañales Premium Talla M",
+      "description": "Pañales ultra absorbentes. Paquete de 36 unidades.",
+      "price": 28.95,
+      "category": "Bebés y Niños",
+      "image": "https://via.placeholder.com/600x400?text=Pañales+Talla+M",
+      "prescription": false
+    },
+    {
+      "id": "p6",
+      "title": "Ibuprofeno 400mg",
+      "description": "Antiinflamatorio no esteroideo. Caja con 24 cápsulas.",
+      "price": 15.75,
+      "category": "Medicamentos",
+      "image": "https://via.placeholder.com/600x400?text=Ibuprofeno+400mg",
+      "prescription": true
+    }
+  ],
+  "orders": [],
+  "contacts": [
+    {
+      "id": "c1764007082147",
+      "name": "juan",
+      "email": "juan@gmail.com",
+      "phone": "30000000001",
+      "message": "hola",
+      "createdAt": "2025-11-24T17:58:02.147Z"
+    }
+  ]
+}
